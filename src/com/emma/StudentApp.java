@@ -12,10 +12,13 @@ public class StudentApp {
 	}
 	public void showStudent() {
 		System.out.println("Student Id = " + studentId);
+		System.out.println("Student name = " + name);
+		System.out.println("Student age = " + age);
 	}
 
 	public static void main(String[] args) {
 		StudentApp studentApp = new StudentApp("25001","Tom",25);
+		studentApp.showStudent();
 	}
 
 }
